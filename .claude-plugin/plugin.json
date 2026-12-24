@@ -1,0 +1,9 @@
+{
+  "name": "tunisie-preuves",
+  "displayName": "Tunisie Preuves",
+  "version": "0.1.0",
+  "description": "Deux skills en français : vérifier chaque référence réglementaire tunisienne d'un livrable contre le texte officiel, et tenir un registre des décisions d'un projet.",
+  "author": { "name": "Contributeurs de Tunisie Preuves" },
+  "license": "MIT",
+  "keywords": ["tunisie", "investissement", "verification", "decisions", "francais"]
+}
